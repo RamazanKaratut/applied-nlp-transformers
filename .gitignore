@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch ve Model Ağırlıkları
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Hugging Face Checkpoints ve Logları
+bert-fine-tuning/bert_turkce_sentiment/
+bert-fine-tuning/logs/
+runs/
+
+# IDE
+.vscode/
+.idea/
+.spyproject/
